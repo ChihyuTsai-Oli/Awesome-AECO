@@ -726,6 +726,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source Model Context Protocol plugin for Rhino 8 on Windows and macOS that lets AI assistants such as Claude and Cursor create, edit and inspect models, build Grasshopper definitions, and run clash checks.
   *Website: [mcp4rhino.mintlify.app](https://mcp4rhino.mintlify.app/) · GitHub: [isque03/mcp4rhino](https://github.com/isque03/mcp4rhino)*
 
+- **MantisCAD Review**
+  Open-source viewer for comparing signed design revisions in a browser, including a facade example with six and nine bays across the same 18 m span. A Windows beta for Rhino 8 and Grasshopper captures geometry and parameter values for local review.
+  *Website: [tomeido.github.io](https://tomeido.github.io/mantis-cad/) · GitHub: [tomeido/mantis-cad](https://github.com/tomeido/mantis-cad)*
+
 ## IoT & Smart Buildings
 
 - **Home Assistant**
