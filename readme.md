@@ -1268,6 +1268,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser-based construction quantity takeoffs with cited formulas, from whole-job bill of materials to quote checking; it publishes no prices. The linked repository holds only the underlying open data (CC BY 4.0).
   *Website: [craftquantities.com](https://craftquantities.com/) · GitHub: [Axelima/craftquantities-open-data](https://github.com/Axelima/craftquantities-open-data)*
 
+- **Bid Revision Check**
+  Browser-based tool for construction estimators that compares required bid addenda with supplier quote logs by proposal and trade. It flags missing confirmations and quantity discrepancies and prepares individual follow-up drafts.
+  *Website: [bid-revision-check.mkl.chatgpt.site](https://bid-revision-check.mkl.chatgpt.site/)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**
