@@ -354,6 +354,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source geometric analysis and quality control tool for reinforced concrete structural drawings in DWG and DXF formats. Identifies columns, shear wall candidates, beams and grid lines, with traceable results for engineering review.
   *GitHub: [serhanapak/pafta_araci](https://github.com/serhanapak/pafta_araci)*
 
+- **LoopFlow**
+  Helps Rhino users update 2D drawings and layout documentation as their 3D models change from schematic design through construction documentation.
+  *Website: [chihyu-tsai.com](https://chihyu-tsai.com/loopflow/) · GitHub: [ChihyuTsai-Oli/LoopFlow](https://github.com/ChihyuTsai-Oli/LoopFlow)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
